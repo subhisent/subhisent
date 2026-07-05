@@ -34,17 +34,15 @@
   ✨ Passionate about transforming ideas into impactful software solutions.
 </p>
 
-
-
 <ul>
-  <li>🎓 Biotechnology Undergraduate with a strong interest in <b>Software Development</b>.</li>
-  <li>🧩 Developing cross-platform web applications using <b>OOPs</b>.</li>
-  <li>💻 Strengthening problem-solving skills through <b>Data Structures & Algorithms</b> in Java.</li>
-  <li>🌱 Currently learning <b>Firebase</b>, <b>REST APIs</b>, and <b>System Design</b>.</li>
-  <li>🚀 Dedicated to building scalable, efficient, and user-friendly applications.</li>
-  <li>🏆 Regularly solving problems on <b>LeetCode</b>.</li>
-  <li>🤝 Open to internships, hackathons, open-source contributions, and collaborative projects.</li>
-  <li>🎨 Outside of coding, I enjoy <b>Painting</b>, <b>Creative Design</b>, <b>Aari Work</b>, and writing poetry.</li>
+<p align = "left">🎓 Biotechnology Undergraduate with a strong interest in <b>Software Development</b>.</p>
+<p align = "left">🧩 Developing cross-platform web applications using <b>OOPs</b>.</p>
+<p align = "left">💻 Strengthening problem-solving skills through <b>Data Structures & Algorithms</b> in Java.</p>
+<p align = "left">🌱 Currently learning <b>Firebase</b>, <b>REST APIs</b>, and <b>System Design</b>.</p>
+<p align = "left">🚀 Dedicated to building scalable, efficient, and user-friendly applications.</p>
+<p align = "left">🏆 Regularly solving problems on <b>LeetCode</b>.</p>
+<p align = "left">🤝 Open to internships, hackathons, open-source contributions, and collaborative projects.</p>
+<p align = "left">🎨 Outside of coding, I enjoy <b>Painting</b>, <b>Creative Design</b>, <b>Aari Work</b>, and writing poetry.</p>
 </ul>
 
 
